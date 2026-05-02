@@ -1,0 +1,16 @@
+{
+  "threshold": 0.538499,
+  "features": [
+    "heart_rate",
+    "spo2",
+    "temperature",
+    "respiration_rate",
+    "systolic_bp",
+    "diastolic_bp"
+  ],
+  "model_size_mb": 0.6998,
+  "roc_auc": 0.982,
+  "training_samples": 5000,
+  "model_type": "IsolationForest",
+  "n_estimators": 200
+}
